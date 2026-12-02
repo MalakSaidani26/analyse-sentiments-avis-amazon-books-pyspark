@@ -1,0 +1,21 @@
+data/
+modele_sentiment/
+resultats_sentiment/
+
+# Fichiers temporaires de Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnement virtuel et fichiers système
+venv/
+.venv/
+.env
+.DS_Store
+Thumbs.db
