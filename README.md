@@ -2,7 +2,7 @@
  
 Projet Big Data : prédire si un avis de livre Amazon est **positif** ou **négatif** à partir de son texte, avec **PySpark** (Spark MLlib) sur un cluster Spark **Standalone** (1 Master + 2 Workers) installé sous Windows.
  
-> 🎓 Projet réalisé par **Malak Saidani** 
+
  
 ---
  
@@ -608,5 +608,4 @@ model = PipelineModel.load("modele_sentiment")
 ## 👩‍💻 Auteure
  
 **Malak Saidani** 
-GitHub : [MalakSaidani26](https://github.com/MalakSaidani26) · LinkedIn : [malak-saidani](https://linkedin.com/in/malak-saidani-019b68334)
  
